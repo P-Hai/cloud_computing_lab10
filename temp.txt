@@ -1,0 +1,4 @@
+API_URL:
+    "https://cwncvg7mbzgethtry42a2nrtri.appsync-api.ap-southeast-1.amazonaws.com/graphql",
+  API_KEY: "da2-xxwxxtlqr5g3jlp55ulln5a4oy",
+  REGION: "ap-southeast-1",
